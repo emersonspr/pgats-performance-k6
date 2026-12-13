@@ -102,8 +102,6 @@ export K6_WEB_DASHBOARD_EXPORT=bonus-search.html
 k6 run tests/bonus.js
 ```
 
-O documento que associa cada endpoint, request, carga e métrica está em [`evidencias_bonus_performance_k6.pdf`](./evidencias_bonus_performance_k6.pdf). Mantenha esse documento e os dois relatórios HTML junto ao projeto para entrega.
-
 ## Como executar
 
 Inicie a API em um terminal Git Bash, a partir da pasta do projeto:
